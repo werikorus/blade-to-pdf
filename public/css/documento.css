@@ -1,0 +1,179 @@
+  :root{
+    --primary-blue: #001689;
+    --primary-green: #00919D;
+  }
+  
+  body {
+    font-family: "Inter";
+  }
+
+  span, strong {
+    color: var(--primary-blue);    font-size: 12px;
+  }
+
+  span {
+    font-size: 12px;
+  }
+  
+  header{    
+    display: flex;
+    width: 100%;
+    height: 250px;
+    /* justify-content: left; */
+    flex-direction: row;
+  }
+
+  .profile-container{
+    width:  240px;
+    flex: 0 0 240px; 
+    position: relative;
+    margin-left: 1em;
+  }
+
+  .vector-bolinhas{
+    width: 170px;
+    height: 170px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    object-fit: cover;
+  }
+
+  .profile_student {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    bottom: 0;
+    left: 10%;
+    top: 16%;
+    z-index: 2;
+    transform: translateZ(0);
+    border-radius: 30px 80px 0 60px;
+  }
+
+  .title-container {
+    align-content: center;
+    color: var(--primary-blue);
+  }
+  
+  .vector-infinity{
+    position: absolute;
+    justify-self: right;
+    width: 400px;
+    right: 10;
+    z-index: -1;
+    color: var(--primary-green);
+  }
+
+  #dataExtenso {
+    margin-top: 80px;
+    margin-bottom: 50px;
+  }
+
+  .titulo-page-header{
+    display: flex; 
+    flex-direction: column; 
+    color: var(--primary-blue);
+  }
+
+  .nome-canditado-page-header{
+    color: var(--primary-green);
+  }
+
+  td {
+    width: 640px;
+    height: 30px;
+  }
+
+  h3 {
+    color: var(--primary-blue);
+    font-weight: bold;
+    font-size: 12px;
+  }
+
+  .school-line {
+    display: flex;
+    width: 80%;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 32px 0 0 0;
+    background-color: var(--primary-green);
+    margin-bottom: 3rem;
+  }
+
+  .school-line > h3 {
+    display: flex;
+    justify-content: center;
+    font-size: 13px;
+    width: 100%;
+    color:white;
+    position: absolute;
+  }
+
+  .school-line > img {
+    width: 150px;
+    height: 150px;
+    margin-left: 80%;
+    /* position: absolute; */
+  }
+
+  .subscription-data {
+    flex: 1;
+    position: relative;
+    margin-top: 1rem;
+    margin-left: 5em;
+    padding-bottom: 3rem;
+  }
+
+  .subscription-data ::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 80;
+    bottom: 0; 
+    width: 5px;
+    background-color: var(--primary-green);
+   }
+
+  .data-container {
+    margin-left: 2rem;
+  }
+
+  .data-container > h3 {
+    color: var(--primary-green);
+  }
+  
+  .tables-container {
+    display: flex;
+  }
+
+  footer {
+    width: 100%;
+    height: 338px;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: end;
+    color: var(--primary-blue);
+    bottom: 0;
+    margin-top: 30px;
+    position: absolute;
+    background-color: antiquewhite;
+  }
+
+  .footer_logo {
+    width: 90px;
+  }
+
+  .footer-container-1 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+
+  .footer-container-2 {
+    min-height: 30px;
+    background: linear-gradient(to left, #01258A, #0EA78E);
+  }
